@@ -16,25 +16,15 @@ export const Header: React.FC<HeaderProps> = ({
 }) => {
   return (
     <header className="w-full border-b border-stone-200 bg-white">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 py-4 flex items-center justify-between">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 py-3 flex items-center justify-between">
 
-        {/* Logo & Brand */}
-        <div className="flex items-center gap-3">
+        {/* Logo */}
+        <div className="flex items-center">
           <img
             src={logo}
-            alt="Mirsad Logo"
-            className="w-12 h-12 object-contain"
+            alt="مرصاد - Mirsad"
+            className="w-24 h-20 object-contain"
           />
-
-          <div>
-            <h1 className="text-xl font-black text-stone-900 tracking-tight">
-              MIRSAD
-            </h1>
-
-            <p className="text-[9px] sm:text-[10px] text-stone-400 font-bold tracking-widest uppercase">
-              Smart Travel & Rescue
-            </p>
-          </div>
         </div>
 
         {/* Action Controls */}
