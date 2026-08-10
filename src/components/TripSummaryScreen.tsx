@@ -23,7 +23,13 @@ export const TripSummaryScreen: React.FC<TripSummaryScreenProps> = ({
   return (
     <div className="max-w-4xl mx-auto space-y-6 py-6 px-4">
       {/* Title Header */}
-      <div className="bg-white border border-stone-200 rounded-2xl p-6 text-center space-y-3 relative overflow-hidden shadow-sm">
+      <div className="bg-white border border-stone-200 rounded-2xl p-6 text-center space-y-3 relative overflow-hidden shadow-sm flex flex-col items-center">
+        <img
+          src="/logo.jpg"
+          alt="شعار مرصاد - Mirsad Logo"
+          referrerPolicy="no-referrer"
+          className="h-16 w-auto object-contain mb-1 mix-blend-multiply"
+        />
         <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-orange-50 border border-orange-200 text-orange-600 text-xs font-bold uppercase tracking-widest">
           <Award className="w-4 h-4 text-orange-600" />
           <span>{getTranslation(language, 'summaryTitle')}</span>

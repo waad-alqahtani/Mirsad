@@ -27,10 +27,13 @@ export const TripPlannerScreen: React.FC<TripPlannerScreenProps> = ({
   return (
     <div className="max-w-4xl mx-auto space-y-8 py-6 px-4">
       {/* Hero Header */}
-      <div className="text-center space-y-3 py-6 relative">
-        <h2 className="text-3xl sm:text-5xl font-black text-stone-900 tracking-tighter uppercase">
-          {getTranslation(language, 'appName')}
-        </h2>
+      <div className="text-center space-y-3 py-6 relative flex flex-col items-center">
+        <img
+          src="/logo.jpg"
+          alt="شعار مرصاد - Mirsad Logo"
+          referrerPolicy="no-referrer"
+          className="h-28 sm:h-32 w-auto object-contain mb-2 hover:scale-105 transition-transform mix-blend-multiply"
+        />
         <p className="text-sm text-stone-500 max-w-xl mx-auto font-medium">
           {getTranslation(language, 'subTagline')}
         </p>

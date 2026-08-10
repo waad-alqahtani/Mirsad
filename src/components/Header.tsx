@@ -19,16 +19,12 @@ export const Header: React.FC<HeaderProps> = ({
       <div className="max-w-7xl mx-auto flex items-center justify-between gap-3">
         {/* Logo & Brand */}
         <div className="flex items-center gap-3">
-          <div className="bg-orange-600 p-2.5 rounded-xl text-white shadow-md shadow-orange-600/20">
-            <Compass className="w-5 h-5 stroke-[2.5]" />
-          </div>
-          <div>
-            <div className="flex items-center gap-2">
-              <h1 className="text-xl sm:text-2xl font-black tracking-tighter text-stone-900">
-                {getTranslation(language, 'appName')}
-              </h1>
-            </div>
-          </div>
+          <img
+            src="/logo.jpg"
+            alt="Mirsad Logo"
+            referrerPolicy="no-referrer"
+            className="h-10 w-auto object-contain mix-blend-multiply"
+          />
         </div>
 
         {/* Action Controls */}
