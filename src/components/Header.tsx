@@ -1,7 +1,6 @@
 import React from 'react';
 import { Language } from '../types';
-import { getTranslation } from '../translations';
-import { Compass, Globe, Sparkles, ShieldCheck } from 'lucide-react';
+import { Globe, Sparkles } from 'lucide-react';
 import logo from '../assets/images/mirsad_original_logo_1786331401615.jpg';
 
 interface HeaderProps {
