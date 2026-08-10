@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { Language, TripData } from '../types';
 import { getTranslation } from '../translations';
 import { MapPin, Calendar, Clock, Navigation, Sparkles, ArrowRight, Shield, Zap } from 'lucide-react';
+import { Logo } from './Logo';
 
 interface TripPlannerScreenProps {
   language: Language;
@@ -28,12 +29,7 @@ export const TripPlannerScreen: React.FC<TripPlannerScreenProps> = ({
     <div className="max-w-4xl mx-auto space-y-8 py-6 px-4">
       {/* Hero Header */}
       <div className="text-center space-y-3 py-6 relative flex flex-col items-center">
-        <img
-          src="/logo.jpg"
-          alt="شعار مرصاد - Mirsad Logo"
-          referrerPolicy="no-referrer"
-          className="h-28 sm:h-32 w-auto object-contain mb-2 hover:scale-105 transition-transform mix-blend-multiply"
-        />
+        <Logo className="h-28 sm:h-36 w-auto object-contain mb-2 hover:scale-105 transition-transform" />
         <p className="text-sm text-stone-500 max-w-xl mx-auto font-medium">
           {getTranslation(language, 'subTagline')}
         </p>
