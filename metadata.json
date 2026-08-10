@@ -1,0 +1,10 @@
+{
+  "name": "Remix Mirsad",
+  "description": "AI-powered smart road trip assistant with proactive safety monitoring, coverage dead-zone alerts, speed warnings, and intelligent rest stop planning.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
